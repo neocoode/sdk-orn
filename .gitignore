@@ -1,0 +1,222 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+node_modules/
+jspm_packages/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js
+.next/
+out/
+.open-next/
+.vercel
+
+# Production builds
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+.env.prd
+.env.prod
+.env.production
+.env.development
+.env.test
+
+# Environment variables in envs/ folder (use GitHub Secrets FRONT_ENV_PRODUCTION in CI)
+envs/.env.local
+envs/.env.prd
+envs/.env.prod
+envs/.env.production
+envs/.env.development
+envs/.env.test
+
+# CI: env file built from secrets (never commit)
+deploy-env/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Parcel-bundler cache
+.cache/
+.parcel-cache/
+
+# Temporary folders
+tmp/
+temp/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# AWS
+.aws/
+*.pem
+*.key
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Turbo
+.turbo
+
+# Sentry
+.sentryclirc
+
+# Local Netlify folder
+.netlify
+
+# Testing
+coverage/
+cypress/videos/
+cypress/screenshots/
+
+# Storybook
+storybook-static/
+.storybook-out
+
+# PWA files
+**/public/sw.js
+**/public/workbox-*.js
+**/public/worker-*.js
+**/public/sw.js.map
+**/public/workbox-*.js.map
+**/public/worker-*.js.map
+
+# Local database
+*.db
+*.sqlite
+dump/
+mongodb-data/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Lock files (keep only one)
+package-lock.json
+# yarn.lock - Keep this, project uses yarn
+# pnpm-lock.yaml - Uncomment if using pnpm
+
+# Project specific
+deploy.log
+aws-config.json
+cloudfront-config*.json
+rootkey.csv
+*.csv
+mds/.last_deployed_commit
+mds/CHANGE_LOGS.md
+logs.log
+
+# Site build artifacts
+platform/site/.next/
+platform/site/out/
+platform/site/.vercel/
+
+# IDE and Editor files
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Serverless Framework
+.serverless/
+.serverless_plugins/
+serverless.env.yml
+serverless.env.json
+
+# Lambda build artifacts
+.build/
+.webpack/
+.esbuild/
+
+# API platform specific
+platform/api/node_modules/
+platform/api/.serverless/
+platform/api/.build/
+platform/api/dist/
+platform/api/yarn.lock
+platform/api/package-lock.json
+platform/api/*.log
+platform/api/logs/
+
+# SST (Serverless Stack)
+.sst/
+
+# Yarn configuration (optional - uncomment if needed)
+# .yarnrc
+# .yarnrc.yml
+
+.env.prd
+*.zip
+/VERSION
