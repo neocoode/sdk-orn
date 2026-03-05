@@ -18,6 +18,7 @@ import type {
   OrionSdkConfig,
 } from './types';
 import { createChatId as createChatIdUtil } from './utils/createChatId';
+import { normalizeConfig } from './utils/normalizeConfig';
 
 export interface OrionAuthApi {
   loginEmail(email: string, password: string): Promise<SdkAuthLoginResponse>;
@@ -53,27 +54,12 @@ export interface OrionInstance {
   requireLogin: boolean;
 }
 
-function toConfig(
-  urlOrConfig: string | OrionSdkConfig,
-  projectApiKey?: string,
-  agentApiKey?: string
-): OrionSdkConfig {
-  if (typeof urlOrConfig === 'string') {
-    return {
-      baseUrl: urlOrConfig,
-      clientApiKey: projectApiKey!,
-      agentApiKey: agentApiKey!,
-    };
-  }
-  return urlOrConfig;
-}
-
 export function connect(
   urlOrConfig: string | OrionSdkConfig,
   projectApiKey?: string,
   agentApiKey?: string
 ): OrionInstance {
-  const config = toConfig(urlOrConfig, projectApiKey, agentApiKey);
+  const config = normalizeConfig(urlOrConfig, projectApiKey, agentApiKey);
   const requireLogin = config.requireLogin !== false;
   const client = new OrionSdkClient(config);
 
